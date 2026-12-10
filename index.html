@@ -1,498 +1,334 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rajnandni Jaiswal</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/59d5160fa5.js" crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rajnandni Jaiswal – Web Developer | WordPress, WooCommerce, Shopify & PHP</title>
+  <meta name="description" content="Rajnandni Jaiswal is a Web Developer with 3+ years of experience building WordPress, WooCommerce, Shopify and PHP websites for clients in India, USA and UK.">
+  <meta name="author" content="Rajnandni Jaiswal">
+  <meta property="og:title" content="Rajnandni Jaiswal – Web Developer">
+  <meta property="og:description" content="WordPress, WooCommerce, Shopify & PHP developer. 3+ years, 25+ websites, clients across India, USA and UK.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jaiswalrajnandni.github.io/Portfolio/">
+  <meta property="og:image" content="https://jaiswalrajnandni.github.io/Portfolio/assets/images/profile.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div id="header">
-        <div class="container">
-            <nav>
-                <img src="images/logo.png" class="logo">
-                <ul id="sidemenu">
-                    <li><a href="#header">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#porject">Project</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
-                </ul>
-                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
-            </nav>
-            <div class="header-text">
-                <h1>Hi, I'm <br><span>Rajnandni</span> Jaiswal </h1>
-            </div>
-        </div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="logo" aria-label="Rajnandni Jaiswal – home">Rajnandni<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav__links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="nav__mobile-cta"><a href="assets/Rajnandni_Jaiswal_Web_Developer_Resume.pdf" download class="btn btn--dark">Download Resume</a></li>
+        </ul>
+      </nav>
+      <a href="assets/Rajnandni_Jaiswal_Web_Developer_Resume.pdf" download class="btn btn--dark nav__cta">Resume <i class="fa-solid fa-arrow-down"></i></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
     </div>
-    <!-------------about--------------->
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="about-col-1">
-                    <img src="images/user.jpeg">
-                </div>
-                <div class="about-col-2">
-                    <h3 class="sub-title">About Me</h3>
-                    <h1>I'm a Web Developer</h1>
-                    <div class="about-raj">
-                        <p>I’m a Web Developer with 3+ years of experience in building responsive, user-friendly, and performance-optimized websites. My core skills include WordPress, PHP, Shopify, React.js, Next.js, HTML, CSS, and JavaScript, enabling me to work across a wide range of projects — from business websites to scalable eCommerce platforms and dynamic web applications.<br />I specialize in creating clean, functional designs that perform seamlessly across all devices. With hands-on experience in React.js and Next.js, I build fast, modern frontends with optimized routing, API integration, and server-side rendering when needed.<br /> In addition, I have solid knowledge of on-page SEO, helping websites rank higher in search engine results and drive organic traffic.<br /> Throughout my work, I focus on writing clean, maintainable code, ensuring fast load times, and delivering results that meet client goals. I approach every project with attention to detail and a strong commitment to quality and usability.<br /> Thank you for visiting my portfolio — I look forward to collaborating and bringing your web ideas to life!
-                        </p>
-                    </div>
-                </div>
-            </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow reveal"><span class="dot"></span> Rajnandni Jaiswal — Web Developer, Varanasi, India</p>
+          <h1 class="hero__title reveal">Building <em>digital experiences</em> that help businesses grow.</h1>
+          <p class="hero__intro reveal">I'm <strong>Rajnandni Jaiswal</strong>, a Web Developer specializing in WordPress, WooCommerce, Shopify and PHP. I build responsive, functional and business-focused websites for clients worldwide.</p>
+          <div class="hero__actions reveal">
+            <a href="#projects" class="btn btn--accent">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="assets/Rajnandni_Jaiswal_Web_Developer_Resume.pdf" download class="link-underline">Download Resume <i class="fa-solid fa-arrow-down"></i></a>
+          </div>
         </div>
+        <div class="hero__visual reveal">
+          <div class="hero__frame">
+            <img src="assets/images/rajnandni.png" alt="Portrait of Rajnandni Jaiswal, Web Developer" width="800" height="1000">
+          </div>
+          <div class="hero__badge"><span>WordPress · WooCommerce · Shopify · PHP ·</span></div>
+          <p class="hero__role">Web Developer<br><em>WordPress & PHP · Shopify</em></p>
+        </div>
+      </div>
+      <div class="container">
+        <ul class="stats reveal">
+          <li><strong>3+</strong><span>Years of experience</span></li>
+          <li><strong>25+</strong><span>Websites developed</span></li>
+          <li><strong>IN · US · UK</strong><span>International client experience</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__aside reveal">
+          <p class="section-num">01 — About</p>
+          <div class="about__img"><img src="assets/images/rajnandni.png" alt="Rajnandni Jaiswal at work" loading="lazy" width="800" height="1000"></div>
+        </div>
+        <div class="about__body">
+          <h2 class="section-title reveal">A little <em>about me</em></h2>
+          <p class="lead reveal">For over three years I've been helping businesses turn ideas into websites that work — fast, responsive and easy to manage.</p>
+          <div class="about__cols reveal">
+            <p>My work centres on WordPress website development, from custom theme work and Elementor layouts to complete WooCommerce stores. I also build and customize Shopify stores and write PHP and frontend code when a project needs more than an off-the-shelf solution.</p>
+            <p>Alongside full-time roles, I work as a freelancer and collaborate remotely with clients across India, the USA and the UK. I independently manage each project — gathering requirements, planning, development, testing, deployment and ongoing maintenance.</p>
+          </div>
+          <ul class="about__facts reveal">
+            <li><span>Based in</span>Varanasi, UP, India</li>
+            <li><span>Focus</span>WordPress · WooCommerce · Shopify · PHP</li>
+            <li><span>Works</span>Remotely with international clients</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">02 — Skills</p>
+          <h2 class="section-title">The toolkit I <em>work with</em></h2>
+        </div>
+        <div class="skills__list">
+          <article class="skill-row reveal">
+            <div class="skill-row__title"><i class="fa-brands fa-wordpress"></i><h3>WordPress Development</h3></div>
+            <ul class="tags"><li>WordPress</li><li>Elementor</li><li>WooCommerce</li><li>Theme Customization</li><li>Plugin Configuration & Customization</li><li>WordPress Maintenance</li><li>Website Migration</li></ul>
+          </article>
+          <article class="skill-row reveal">
+            <div class="skill-row__title"><i class="fa-solid fa-code"></i><h3>Frontend Development</h3></div>
+            <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap</li><li>Responsive Web Design</li></ul>
+          </article>
+          <article class="skill-row reveal">
+            <div class="skill-row__title"><i class="fa-solid fa-server"></i><h3>Backend Development</h3></div>
+            <ul class="tags"><li>PHP</li><li>MySQL</li><li>React.js <small>(Basic)</small></li><li>Next.js <small>(Basic)</small></li><li>REST API Integration</li></ul>
+          </article>
+          <article class="skill-row reveal">
+            <div class="skill-row__title"><i class="fa-brands fa-shopify"></i><h3>Shopify</h3></div>
+            <ul class="tags"><li>Shopify Store Setup</li><li>Theme Customization</li><li>App Integration</li><li>Product & Store Management</li></ul>
+          </article>
+          <article class="skill-row reveal">
+            <div class="skill-row__title"><i class="fa-solid fa-screwdriver-wrench"></i><h3>Tools & Other Skills</h3></div>
+            <ul class="tags"><li>Git</li><li>GitHub</li><li>VS Code</li><li>cPanel</li><li>Hostinger</li><li>XAMPP</li><li>phpMyAdmin</li><li>On-Page SEO</li><li>Technical SEO</li><li>Website Speed Optimization</li><li>Hosting & Domain Configuration</li><li>Payment Gateway Integration</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <p class="section-num">03 — Selected Work</p>
+            <h2 class="section-title">Featured <em>projects</em></h2>
+          </div>
+          <div class="filters" id="filters" role="group" aria-label="Filter projects by category"></div>
+        </div>
+        <div class="projects__grid" id="projectsGrid"></div>
+        <p class="projects__empty" id="projectsEmpty" hidden>No projects in this category yet.</p>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">04 — Experience</p>
+          <h2 class="section-title">Where I've <em>worked</em></h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__meta"><span class="timeline__date">May 2024 — Present</span><span class="pill">Current</span></div>
+            <div class="timeline__content">
+              <h3>Web Developer</h3><p class="timeline__company">Maviyom Aviation</p>
+              <ul><li>Develop and manage WordPress websites.</li><li>Customize WordPress themes, plugins and Elementor layouts.</li><li>Implement PHP functionality and website improvements.</li><li>Work with React.js and Next.js on frontend tasks.</li><li>Handle website maintenance and troubleshooting.</li><li>Perform website speed optimization.</li><li>Manage hosting, website migration and deployment.</li></ul>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__meta"><span class="timeline__date">Jan 2024 — Apr 2024</span></div>
+            <div class="timeline__content">
+              <h3>Web Developer</h3><p class="timeline__company">Avesent</p>
+              <ul><li>Worked on PHP-based eCommerce development.</li><li>Developed and customized WordPress and Shopify websites.</li><li>Created responsive website layouts.</li><li>Worked on SEO improvements.</li><li>Managed WordPress websites and content.</li></ul>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <div class="timeline__meta"><span class="timeline__date">Jul 2023 — Dec 2023</span></div>
+            <div class="timeline__content">
+              <h3>Junior Web Developer</h3><p class="timeline__company">Quality Zone Infotech</p>
+              <ul><li>Developed and maintained WordPress websites.</li><li>Customized themes and plugins.</li><li>Worked with HTML, CSS, JavaScript and PHP.</li><li>Created responsive website layouts.</li><li>Fixed website issues and performed maintenance.</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FREELANCE ============ -->
+    <section class="section freelance">
+      <div class="container freelance__grid">
+        <div class="reveal">
+          <p class="section-num section-num--light">05 — Freelance</p>
+          <h2 class="section-title">Independent work, <em>end to end.</em></h2>
+          <p class="freelance__text">As a freelancer I work directly with clients in India, the United States and the United Kingdom — understanding what they need, handling the project independently and delivering a complete, working website.</p>
+          <ul class="checks">
+            <li><i class="fa-solid fa-check"></i>Direct client communication</li>
+            <li><i class="fa-solid fa-check"></i>Understanding client requirements</li>
+            <li><i class="fa-solid fa-check"></i>Independent project handling</li>
+            <li><i class="fa-solid fa-check"></i>Managing multiple projects</li>
+            <li><i class="fa-solid fa-check"></i>Complete website delivery</li>
+          </ul>
+        </div>
+        <div class="freelance__services reveal">
+          <h3>Freelance services</h3>
+          <ol>
+            <li>WordPress Website Development</li>
+            <li>WooCommerce eCommerce Websites</li>
+            <li>Shopify Store Development</li>
+            <li>Website Redesign & Customization</li>
+            <li>Website Migration & Deployment</li>
+            <li>Website Maintenance & Troubleshooting</li>
+            <li>Website Speed Optimization</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section class="section achievements">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">06 — Highlights</p>
+          <h2 class="section-title">Key <em>achievements</em></h2>
+        </div>
+        <div class="ach-grid">
+          <div class="ach ach--big reveal"><strong>25+</strong><p>Websites developed and managed</p></div>
+          <div class="ach reveal"><i class="fa-solid fa-earth-asia"></i><p>Worked with clients across India, USA and UK</p></div>
+          <div class="ach reveal"><i class="fa-solid fa-route"></i><p>Independently managed projects from requirements to deployment</p></div>
+          <div class="ach reveal"><i class="fa-solid fa-layer-group"></i><p>Business, eCommerce, portfolio, educational and landing-page websites</p></div>
+          <div class="ach reveal"><i class="fa-solid fa-credit-card"></i><p>Hosting migration and payment gateway integration</p></div>
+          <div class="ach reveal"><i class="fa-solid fa-list-check"></i><p>Managed multiple website projects and client requirements</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">07 — Services</p>
+          <h2 class="section-title">How I can help <em>your business</em></h2>
+        </div>
+        <div class="services__list">
+          <article class="service reveal"><span class="service__num">01</span><i class="fa-brands fa-wordpress"></i><h3>WordPress Website Development</h3><p>Custom, easy-to-manage WordPress websites built around your business goals.</p></article>
+          <article class="service reveal"><span class="service__num">02</span><i class="fa-solid fa-cart-shopping"></i><h3>WooCommerce Development</h3><p>Online stores with products, payments, shipping and a smooth checkout.</p></article>
+          <article class="service reveal"><span class="service__num">03</span><i class="fa-brands fa-shopify"></i><h3>Shopify Store Development</h3><p>Store setup, theme customization, apps and product management on Shopify.</p></article>
+          <article class="service reveal"><span class="service__num">04</span><i class="fa-solid fa-pen-ruler"></i><h3>Website Redesign & Customization</h3><p>Refresh an outdated site with a modern, responsive look and better structure.</p></article>
+          <article class="service reveal"><span class="service__num">05</span><i class="fa-solid fa-wrench"></i><h3>Website Maintenance & Troubleshooting</h3><p>Updates, backups, bug fixes and quick help when something breaks.</p></article>
+          <article class="service reveal"><span class="service__num">06</span><i class="fa-solid fa-gauge-high"></i><h3>Website Speed Optimization</h3><p>Faster load times through image, caching and code optimization.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section process">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-num">08 — Process</p>
+          <h2 class="section-title">My work <em>process</em></h2>
+        </div>
+        <ol class="process__track">
+          <li class="step reveal"><span class="step__num">01</span><h3>Understand Requirements</h3><p>Understand the client's business goals and project requirements.</p></li>
+          <li class="step reveal"><span class="step__num">02</span><h3>Planning & Structure</h3><p>Plan the website structure, content and functionality.</p></li>
+          <li class="step reveal"><span class="step__num">03</span><h3>Development</h3><p>Build responsive and functional website pages.</p></li>
+          <li class="step reveal"><span class="step__num">04</span><h3>Testing & Optimization</h3><p>Check responsiveness, functionality, performance and usability.</p></li>
+          <li class="step reveal"><span class="step__num">05</span><h3>Launch & Deployment</h3><p>Deploy the completed website and ensure everything works correctly.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ INTERNATIONAL ============ -->
+    <section class="section global">
+      <div class="container global__grid">
+        <div class="reveal">
+          <p class="section-num">09 — Remote Collaboration</p>
+          <h2 class="section-title">Working with clients <em>across borders</em></h2>
+          <p class="lead">I have experience working with businesses and clients across different markets, understanding their requirements and delivering website solutions remotely.</p>
+          <p class="global__note">All collaboration is remote, from Varanasi, India.</p>
+        </div>
+        <ul class="global__places reveal">
+          <li><span class="code">IN</span><div><h3>India</h3><p>Home base · IST (UTC+5:30)</p></div></li>
+          <li><span class="code">US</span><div><h3>United States</h3><p>Remote client collaboration</p></div></li>
+          <li><span class="code">UK</span><div><h3>United Kingdom</h3><p>Remote client collaboration</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact__grid">
+        <div class="reveal">
+          <p class="section-num section-num--light">10 — Contact</p>
+          <h2 class="contact__title">Have a project in mind? <em>Let's build something great.</em></h2>
+          <ul class="contact__details">
+            <li><i class="fa-regular fa-envelope"></i><a href="mailto:rajnandnijaiswal101@gmail.com">rajnandnijaiswal101@gmail.com</a></li>
+            <li><i class="fa-brands fa-linkedin-in"></i><a href="https://www.linkedin.com/in/rajnandni-jaiswal-a126991aa/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><i class="fa-brands fa-github"></i><a href="https://github.com/jaiswalrajnandni" target="_blank" rel="noopener">GitHub</a></li>
+            <li><i class="fa-solid fa-globe"></i><a href="https://jaiswalrajnandni.github.io/Portfolio/">jaiswalrajnandni.github.io/Portfolio</a></li>
+            <li><i class="fa-brands fa-whatsapp"></i><a href="https://wa.me/917309956769" target="_blank" rel="noopener">+91 730 995 6769</a></li>
+          </ul>
+        </div>
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="form__row">
+            <label>Name<input type="text" name="name" required autocomplete="name"></label>
+            <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          </div>
+          <label>Subject<input type="text" name="subject" required></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button type="submit" class="btn btn--accent">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+          <p class="form__note" id="formNote" role="status">This opens your email app with the message ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#home" class="logo">Rajnandni Jaiswal<span>.</span></a>
+        <p>Web Developer | WordPress & PHP Developer | Shopify Developer</p>
+      </div>
+      <nav aria-label="Footer navigation"><ul class="footer__links">
+        <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li>
+      </ul></nav>
+      <ul class="footer__social">
+        <li><a href="https://www.linkedin.com/in/rajnandni-jaiswal-a126991aa/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+        <li><a href="https://github.com/jaiswalrajnandni" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+        <li><a href="mailto:rajnandnijaiswal101@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a></li>
+      </ul>
     </div>
-    <!------------------skills------------------->
-    <div id="skills">
-        <div class="container">
-            <h1 class="sub-title">Skills</h1>
-            <div class="skills-title">
-                <h1>Technologies I Know</h1>
-                <p>Discover the technologies I am proficient in and can bring to your project</p>
-            </div>
-            <div class="skills-list">
-                <div class="work">
-                    <img src="images/php.png">
-                </div>
-                <div class="work">
-                    <img src="images/wordpress.jpg">
-                </div>
-                <div class="work">
-                    <img src="images/shopify.png">
-                </div>
-                <div class="work">
-                    <img src="images/react.png">
-                </div>
-                <div class="work">
-                    <img src="images/next.png">
-                </div>
-                <div class="work">
-                    <img src="images/mySQL.jpg">
-                </div>
-                <div class="work">
-                    <img src="images/html.jpg">
-                </div>
-                <div class="work">
-                    <img src="images/css.png">
-                </div>
-                <div class="work">
-                    <img src="images/javascript.jpg">
-                </div>
-                <div class="work">
-                    <img src="images/c.jpg">
-                </div>
-            </div>
-        </div>
-    </div>
-    <!--------------------portfolio--------------------->
-    <div id="portfolio">
-        <div class="container">
-            <h1 class="sub-title">Portfolio</h1>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pro11.png">
-                    <div class="layer">
-                        <h3>The Big Five Coffee NZ</h3>
-                        <p>I developed the The Big Five Coffee NZ website using WordPress, creating an engaging platform that showcases African-inspired coffee culture in New Zealand. The website features smooth navigation, a welcoming user experience, and visually appealing sections highlighting premium coffee blends, community connections, and the brand’s passion for delivering memorable coffee moments to customers.</p>
-                        <a href="https://thebigfivecoffeenz.com/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pro2.png">
-                    <div class="layer">
-                        <h3>Avesent</h3>
-                        <p>I developed the Avesent website using PHP, integrating a user-friendly platform for renting and selling laptops, desktops, printers, and accessories. The website features seamless navigation,secure payment integration, and a blog powered by WordPress for product updates and customer engagement.</p>
-                        <a href="https://avesent.in/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pro17.png">
-                    <div class="layer">
-                        <h3>VR Garage</h3>
-                        <p>I developed the VR Garage website using WordPress and Elementor, creating a modern, responsive platform that highlights its all-in-one garage management software. The site effectively showcases features for managing operations, simplifying workflows, and collecting payments seamlessly.</p>
-                        <a href="https://vrgarage.co/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pro18.png">
-                    <div class="layer">
-                        <h3>Deeper Clean Services</h3>
-                        <p>I developed the Deeper Clean Services website using WordPress and Elementor, creating a responsive, user-friendly platform that showcases top-quality cleaning solutions in Christchurch. The site highlights their commitment to delivering exceptional, customized cleaning services for homes and workplaces.</p>
-                        <a href="https://deeperclean.co.nz/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pro9.png">
-                    <div class="layer">
-                        <h3>THE PUCCI</h3>
-                        <p>I developed The Pucci website using WordPress and WooCommerce, creating a fully functional e-commerce platform with a smooth shopping experience. Utilizing the WPBakery page builder, I designed an engaging, responsive site that showcases luxury products and enhances customer purchasing experiences.</p>
-                        <a href="https://thepucci.com/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pro10.png">
-                    <div class="layer">
-                        <h3>Haven on the Farm</h3>
-                        <p>I developed **Haven on the Farm** website using WordPress and Elementor, creating a visually appealing and user-friendly platform. The website features a seamless booking system, detailed property listings, and a responsive design to enhance the guest experience.</p>
-                        <a href="https://havenonthefarm.com/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pro21.png">
-                    <div class="layer">
-                        <h3>Polki</h3>
-                        <p>I developed the Polki website using Shopify, creating an elegant and responsive e-commerce platform that connects customers with skilled artisans across India. The site highlights unique, authentic, and contemporary jewelry designs, offering quality craftsmanship at affordable prices.</p>
-                        <a href="https://polkisarees.com/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pro20.png">
-                    <div class="layer">
-                        <h3>Sri Sawariya Jewellers</h3>
-                        <p>I built the Sri Sawariya Jewellers website using Shopify, designing a graceful and responsive online store that blends tradition with elegance. The site showcases beautifully crafted jewelry pieces made with love, precision, and a timeless touch of sparkle.</p>
-                        <a href="https://srisawariyajewellers.in/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pro4.png">
-                    <div class="layer">
-                        <h3>Rampal Cycle Store</h3>
-                        <p>Rampal Cycle Store is a WordPress WooCommerce website for a bicycle store. It features an intuitive design, detailed product listings, and a user-friendly interface, providingcustomers with comprehensive information about available bicycles and accessories.</p>
-                        <a href="https://rampalcyclestore.com/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pro5.png">
-                    <div class="layer">
-                        <h3>Om Paithani and Silk Sarees</h3>
-                        <p>OM Paithani and Silk Sarees is a Shopify website specializing in traditional sarees. I contributed by adding products and creating blog posts, enhancing the site's content and providing customers with detailed product information and engaging articles about sarees.
-                        </p>
-                        <a href="https://www.ompaithani.com/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pro15.png">
-                    <div class="layer">
-                        <h3>Infinite Innovations Store</h3>
-                        <p>Infinite Innovations Store is a Shopify website designed for a seamless and user-friendly eCommerce experience. Built with a clean and modern layout, it showcases high-quality products and focuses on easy navigation, fast performance, and exceptional customer service for online shoppers.</p>
-                        <a href="https://www.infinitestore.in/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pro16.png">
-                    <div class="layer">
-                        <h3>GurnayaHome</h3>
-                        <p>GurnayaHome is a Shopify website designed to showcase handcrafted wooden home décor and kitchen essentials. Built with a warm and elegant design, it highlights India’s rich artisan heritage. The site offers a modern, responsive, and user-friendly shopping experience for handcrafted lovers.</p>
-                        <a href="https://gurnayahome.in/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pro12.png">
-                    <div class="layer">
-                        <h3>BPKTKD</h3>
-                        <p>BPKTKD is a WordPress website built using Elementor for a martial arts academy. It features a modern, responsive design with sections for training programs, instructors, and events, providing a clean and user-friendly experience for visitors on all devices.</p>
-                        <a href="https://bpktkd.com/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pro1.png">
-                    <div class="layer">
-                        <h3>Video Content Creator</h3>
-                        <p>The Video Content Creator is a website designed to help businesses create professional videos with ease. Built using PHP for backend functionality and HTML/CSS for the frontend. The website is fully responsive, ensuring a seamless experience on all devices.</p>
-                        <a href="https://www.qualityzoneinfotech.com/influencer/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pro27.png">
-                    <div class="layer">
-                        <h3>Aurex</h3>
-                        <p>I developed the Aurex website using WordPress, creating a modern and user-friendly platform that promotes eco-friendly waterless car wash solutions. The website features smooth navigation, engaging product showcases, and informative sections highlighting sustainability, vehicle protection, and cost-effective car care services, delivering a seamless experience for customers and distributors across India.
-</p>
-                        <a href="https://aurex.vecrep.com/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pro26.png">
-                    <div class="layer">
-                        <h3>Neshvastore</h3>
-                        <p>I built the Neshvastore website on Shopify, creating a modern and user-friendly online store. Designed for a smooth and secure shopping journey, it highlights premium products and reliable customer support, delivering a convenient and enjoyable e-commerce experience.</p>
-                        <a href="https://neshvastore.com/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pro25.png">
-                    <div class="layer">
-                        <h3>Movemart</h3>
-                        <p>I developed the Movemart website using Shopify, designing a dynamic and responsive online shopping platform in India. The site features a wide range of products, including kitchen items, home décor, fashion, electronics, and more, offering free shipping and secure payment options.</p>
-                        <a href="https://movemart.store/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pro24.png">
-                    <div class="layer">
-                        <h3>Big Super Deal</h3>
-                        <p>I built the Big Super Deal website using Shopify, creating a smooth and responsive e-commerce platform. The site offers a wide range of quality products with reliable service, ensuring customers enjoy a convenient, secure, and satisfying online shopping experience.</p>
-                        <a href="https://bigsuperdeal.com/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pro23.png">
-                    <div class="layer">
-                        <h3>Subbazzar</h3>
-                        <p>I developed the Subbazzar website using Shopify, crafting a modern and user-friendly online store. The platform ensures a smooth, secure, and enjoyable shopping experience, featuring quality products and dedicated customer support for a seamless buying journey.</p>
-                        <a href="https://subbazaar.in/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pro22.png">
-                    <div class="layer">
-                        <h3>CriesnCuddles</h3>
-                        <p>I created the CriesnCuddles website using Shopify, designing a warm and responsive online store focused on baby care essentials. The site ensures a safe, smooth, and delightful shopping experience, showcasing products crafted with love, comfort, and trusted quality for little ones.</p>
-                        <a href="https://criesncuddles.com/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pro19.png">
-                    <div class="layer">
-                        <h3>The Divine Home</h3>
-                        <p>I developed The Divine Home website using Shopify, creating a stylish and responsive e-commerce platform. The site showcases premium products in fashion, home décor, fitness, and gadgets, offering fast delivery, secure payments, and excellent customer support.</p>
-                        <a href="https://thedivinehome.in/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pro28.png">
-                    <div class="layer">
-                        <h3>Avesent</h3>
-                        <p>I developed the Avesent website using WordPress, building a professional and responsive platform that highlights top-notch digital marketing solutions. The site showcases Avesent’s expertise in enhancing online presence, driving visibility, and empowering businesses to achieve digital success.</p>
-                        <a href="https://avesent.com/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pro13.png">
-                    <div class="layer">
-                        <h3>Conveyor Technology</h3>
-                        <p>Conveyor Technology is a WordPress website built using Elementor. It features a professional, industry-focused design with dedicated sections for products, services, company overview, and industries served. The site is SEO-friendly, modern, fast-loading, and fully responsive across all devices.</p>
-                        <a href="https://conveyortechnology.in/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pro8.png">
-                    <div class="layer">
-                        <h3>AAA Interior Worker</h3>
-                        <p>I developed the AAA Interior Worker website using WordPress, creating a responsive and user-friendly platform to showcase their interior design services. This project highlights my expertise in WordPress and my ability to deliver professional and functional websites for service-oriented businesses.</p>
-                        <a href="https://www.aaainteriorworker.com/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pro14.png">
-                    <div class="layer">
-                        <h3>MLTMS</h3>
-                        <p>MLTMS is a WordPress website built using Elementor for a trusted translation and interpretation service provider. It features a clean, professional design with sections for services, industries served, and team expertise, offering a responsive and user-friendly experience across all devices.</p>
-                        <a href="https://www.mltms.org/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pro7.png">
-                    <div class="layer">
-                        <h3>Quality Zone Infotech US</h3>
-                        <p>I developed the Quality Zone Infotech US website using PHP, creating a responsive and user-friendly platform that showcases our digital services, including web development, e-commerce solutions, SEO, digital marketing, and mobile app development. This project enhanced our online presence and service accessibility.</p>
-                        <a href="https://qualityzoneinfotech.us/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="work-list">
-                <div class="work">
-                    <img src="images/pro3.png">
-                    <div class="layer">
-                        <h3>Element MNM Solution</h3>
-                        <p>Element MNM Solution is a WordPress website built using Elementor, designed for a company providing smart city project services. It features a modern design, detailed service descriptions, and interactive elements, offering a user-friendly experience for clients interested in innovative urban solutions.</p>
-                        <a href="https://elementalmnmsolutions.com/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="images/pro6.png">
-                    <div class="layer">
-                        <h3>College Details</h3>
-                        <p>College Details is a .NET website that catalogs universities and colleges, complete with detailed course information. My contributions included adding comprehensive educational data and crafting informative descriptions, enhancing the site’s value as a resource for prospective students.</p>
-                        <a href="https://collegedetails.in/" target="_blank">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-------------------contact---------------------->
+    <div class="container footer__bottom">© <span id="year"></span> Rajnandni Jaiswal. All rights reserved.</div>
+  </footer>
 
-    <div id="contact">
-        <div class="container">
-            <div class="row">
-                <div class="contact-left">
-                    <h1 class="sub-title">Contact Me</h1>
-                    <p><i class="fa-solid fa-paper-plane"></i>rajnandnijaiswal101@gmail.com</p>
-                    <p><i class="fa-solid fa-square-phone"></i>7309956769</p>
-                    <div class="social-icons">
-                        <a href="https://www.linkedin.com/in/rajnandni-jaiswal-a126991aa"><i
-                                class="fa-brands fa-linkedin"></i></a>
-                        <a href="https://github.com/jaiswalrajnandni"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                    <a href="images/my-cv.pdf" download class="btn btn2">Download CV</a>
-                </div>
-                <div class="contact-right">
-                    <form name="submit-to-google-sheet">
-                        <input type="text" name="Name" placeholder="Your Name" required>
-                        <input type="email" name="Email" placeholder="Your Email" required>
-                        <textarea name="Message" rows="6" placeholder="Your Message" required></textarea>
-                        <button type="submit" class="btn btn2" id="submitBtn">Submit</button>
-                    </form>
-                    <span id="msg"></span>
-                </div>
-            </div>
-        </div>
-        <div class="copyright">
-            <p>Developed with <i class="fa-solid fa-heart"></i> Rajnandni &copy; 2026</p>
-        </div>
-    </div>
-    <script>
-        var tablinks = document.getElementsByClassName("tab-links");
-        var tabcontents = document.getElementsByClassName("tab-contents");
-        function opentab(tabname) {
-            for (tablink of tablinks) {
-                tablink.classList.remove("active-link");
-            }
-            for (tabcontent of tabcontents) {
-                tabcontent.classList.remove("active-tab");
-            }
-            event.currentTarget.classList.add("active-link");
-            document.getElementById(tabname).classList.add("active-tab");
-        }
-    </script>
-    <script>
-        var sidemeu = document.getElementById("sidemenu");
-        function openmenu() {
-            sidemeu.style.right = "0";
-        }
-        function closemenu() {
-            sidemeu.style.right = "-200px";
-        }
-    </script>
-    <script>
-        const scriptURL = 'https://script.google.com/macros/s/AKfycbxjKqMgsqSwz_4H2bukQDFfOMTsu13tcJTt-fL_14MOt0hjK3FmjESh8AV-jXaTKe6M/exec';
-        const form = document.forms['submit-to-google-sheet'];
-        const msg = document.getElementById('msg');
-        const submitBtn = document.getElementById('submitBtn');
+  <!-- Project details dialog -->
+  <dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
+    <button class="modal__close" id="modalClose" aria-label="Close project details"><i class="fa-solid fa-xmark"></i></button>
+    <div id="modalBody"></div>
+  </dialog>
 
-        form.addEventListener('submit', e => {
-            e.preventDefault();
-
-            submitBtn.disabled = true;
-            submitBtn.innerText = "Submitting...";
-
-            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
-                .then(response => {
-                    msg.innerHTML = "Message sent successfully!";
-                    setTimeout(() => {
-                        msg.innerHTML = "";
-                    }, 5000);
-
-                    form.reset();
-
-                    submitBtn.disabled = false;
-                    submitBtn.innerText = "Submit";
-                })
-                .catch(error => {
-                    console.error('Error!', error.message);
-                    msg.innerHTML = "Something went wrong!";
-
-                    submitBtn.disabled = false;
-                    submitBtn.innerText = "Submit";
-                });
-        });
-
-    </script>
+  <script src="script.js"></script>
 </body>
-
 </html>
